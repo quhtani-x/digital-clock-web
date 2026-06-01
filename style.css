@@ -1,0 +1,26 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Courier New", monospace;
+  background: #0d0d1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.clock { text-align: center; }
+
+/* the big glowing time */
+.time {
+  font-size: 5rem;
+  color: #00e5ff;
+  letter-spacing: 4px;
+  text-shadow: 0 0 20px rgba(0, 229, 255, 0.6);
+}
+
+.date {
+  font-size: 1.4rem;
+  color: #888;
+  margin-top: 12px;
+}
